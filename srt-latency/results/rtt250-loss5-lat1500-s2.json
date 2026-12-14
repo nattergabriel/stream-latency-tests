@@ -1,0 +1,101 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 250,
+    "lossPercent": 5,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 1500,
+    "sendLatencyParam": "1500000",
+    "recvLatency": 1500,
+    "seed": 2,
+    "duration": 60
+  },
+  "packets": 29159,
+  "delivered": 29159,
+  "lostForGood": 0,
+  "late": 5,
+  "glitches": 1,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [
+    8290,
+    8290,
+    8290,
+    8290,
+    8290
+  ],
+  "seconds": 53.8,
+  "delayMs": {
+    "median": 1628.4955410000002,
+    "p99": 1632.6305409999986,
+    "max": 1700.6810420000002
+  },
+  "relay": {
+    "dropped": {
+      "up": 1735,
+      "down": 117
+    },
+    "forwarded": {
+      "up": 33924,
+      "down": 2619
+    }
+  },
+  "receiverStats": {
+    "sid": 478546471,
+    "timepoint": "2026-12-11T12:19:47.551896+0100",
+    "time": 59575,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 251.644,
+      "bandwidth": 382.788,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33099,
+      "packetsUnique": 33036,
+      "packetsLost": 1605,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 1657,
+      "packetsBelated": 50,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43680592,
+      "bytesUnique": 43595476,
+      "bytesLost": 2020906,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11314500,
+      "msBuf": 1491,
+      "mbitRate": 5.86555,
+      "msTsbPdDelay": 1500
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}

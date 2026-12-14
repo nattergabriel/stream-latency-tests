@@ -1,0 +1,97 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 20,
+    "lossPercent": 1,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 60,
+    "sendLatencyParam": "60000",
+    "recvLatency": 60,
+    "seed": 3,
+    "duration": 60
+  },
+  "packets": 30086,
+  "delivered": 30085,
+  "lostForGood": 1,
+  "late": 0,
+  "glitches": 1,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [
+    30223
+  ],
+  "lateAtMs": [],
+  "seconds": 55.4,
+  "delayMs": {
+    "median": 73.63145800000075,
+    "p99": 76.88674999999967,
+    "max": 114.57266600000003
+  },
+  "relay": {
+    "dropped": {
+      "up": 360,
+      "down": 21
+    },
+    "forwarded": {
+      "up": 35725,
+      "down": 2943
+    }
+  },
+  "receiverStats": {
+    "sid": 385831951,
+    "timepoint": "2026-12-11T11:56:15.659755+0100",
+    "time": 59307,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 21.753,
+      "bandwidth": 495.528,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33213,
+      "packetsUnique": 33022,
+      "packetsLost": 332,
+      "packetsDropped": 1,
+      "packetsRetransmitted": 522,
+      "packetsBelated": 191,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43834316,
+      "bytesUnique": 43577376,
+      "bytesLost": 418038,
+      "bytesDropped": 1245,
+      "byteAvailBuf": 12256500,
+      "msBuf": 44,
+      "mbitRate": 5.91279,
+      "msTsbPdDelay": 60
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": "11:55:46.661812/!W:SRT.br: @385831951: RCV-DROPPED 1 packet(s). Packet seqno %1126374109 delayed for 5.052 ms"
+  }
+}

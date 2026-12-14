@@ -1,0 +1,130 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 100,
+    "lossPercent": 0,
+    "burstMs": 300,
+    "burstEverySec": 10,
+    "latency": 600,
+    "sendLatencyParam": "600000",
+    "recvLatency": 600,
+    "seed": 1,
+    "duration": 60
+  },
+  "packets": 29781,
+  "delivered": 29781,
+  "lostForGood": 0,
+  "late": 34,
+  "glitches": 1,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [
+    5823,
+    5823,
+    5823,
+    5823,
+    5823,
+    5823,
+    5823,
+    5823,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5824,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861,
+    5861
+  ],
+  "seconds": 54.8,
+  "delayMs": {
+    "median": 653.6734160000051,
+    "p99": 656.2860000000001,
+    "max": 754.1123750000006
+  },
+  "relay": {
+    "dropped": {
+      "up": 1019,
+      "down": 26
+    },
+    "forwarded": {
+      "up": 35565,
+      "down": 2279
+    }
+  },
+  "receiverStats": {
+    "sid": 853801733,
+    "timepoint": "2026-12-11T12:24:04.497384+0100",
+    "time": 59471,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 101.517,
+      "bandwidth": 427.8,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33293,
+      "packetsUnique": 33073,
+      "packetsLost": 1008,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 1228,
+      "packetsBelated": 220,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43932964,
+      "bytesUnique": 43644480,
+      "bytesLost": 1264302,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11818500,
+      "msBuf": 585,
+      "mbitRate": 5.90982,
+      "msTsbPdDelay": 600
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}

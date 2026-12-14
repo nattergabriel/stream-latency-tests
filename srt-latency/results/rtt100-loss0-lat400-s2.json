@@ -1,0 +1,113 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 100,
+    "lossPercent": 0,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 400,
+    "sendLatencyParam": "400000",
+    "recvLatency": 400,
+    "seed": 2,
+    "duration": 60
+  },
+  "packets": 29871,
+  "delivered": 29871,
+  "lostForGood": 0,
+  "late": 17,
+  "glitches": 1,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40457,
+    40504,
+    40504,
+    40504,
+    40504
+  ],
+  "seconds": 55,
+  "delayMs": {
+    "median": 454.6288329999952,
+    "p99": 457.21404200000325,
+    "max": 551.453416999997
+  },
+  "relay": {
+    "dropped": {
+      "up": 0,
+      "down": 0
+    },
+    "forwarded": {
+      "up": 35475,
+      "down": 2358
+    }
+  },
+  "receiverStats": {
+    "sid": 961013133,
+    "timepoint": "2026-12-11T12:20:53.119442+0100",
+    "time": 59270,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 101.896,
+      "bandwidth": 525.06,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 32958,
+      "packetsUnique": 32958,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsBelated": 0,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43493532,
+      "bytesUnique": 43493532,
+      "bytesLost": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11973000,
+      "msBuf": 382,
+      "mbitRate": 5.87053,
+      "msTsbPdDelay": 400
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}

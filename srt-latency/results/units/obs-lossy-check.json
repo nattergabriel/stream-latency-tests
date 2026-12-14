@@ -1,0 +1,95 @@
+{
+  "config": {
+    "sender": "obs",
+    "rtt": 100,
+    "lossPercent": 2,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": null,
+    "sendLatencyParam": "&latency=400000",
+    "recvLatency": 400,
+    "seed": 1,
+    "duration": 180
+  },
+  "packets": 83124,
+  "delivered": 83124,
+  "lostForGood": 0,
+  "late": 0,
+  "glitches": 0,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 193,
+  "missingAtMs": [],
+  "lateAtMs": [],
+  "seconds": 175.7,
+  "delayMs": {
+    "median": 452.926875000001,
+    "p99": 456.7166249999973,
+    "max": 467.81091699999524
+  },
+  "relay": {
+    "dropped": {
+      "up": 2399,
+      "down": 159
+    },
+    "forwarded": {
+      "up": 121054,
+      "down": 8564
+    }
+  },
+  "receiverStats": {
+    "sid": 581405228,
+    "timepoint": "2026-12-11T12:41:57.883203+0100",
+    "time": 181804,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 101.042,
+      "bandwidth": 1300.39,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 116670,
+      "packetsUnique": 116534,
+      "packetsLost": 2253,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 2388,
+      "packetsBelated": 136,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 149239428,
+      "bytesUnique": 149068568,
+      "bytesLost": 2811484,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11997000,
+      "msBuf": 395,
+      "mbitRate": 6.56702,
+      "msTsbPdDelay": 400
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 100,
+    "lossPercent": 1,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 200,
+    "sendLatencyParam": "200000",
+    "recvLatency": 200,
+    "seed": 3,
+    "duration": 60
+  },
+  "packets": 29978,
+  "delivered": 29974,
+  "lostForGood": 4,
+  "late": 10,
+  "glitches": 5,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [
+    10057,
+    13261,
+    20621,
+    31392
+  ],
+  "lateAtMs": [
+    26230,
+    26230,
+    26230,
+    26230,
+    26230,
+    26230,
+    26230,
+    26230,
+    26230,
+    26230
+  ],
+  "seconds": 55.2,
+  "delayMs": {
+    "median": 255.50479199999972,
+    "p99": 260.4986250000002,
+    "max": 319.25337500000023
+  },
+  "relay": {
+    "dropped": {
+      "up": 355,
+      "down": 16
+    },
+    "forwarded": {
+      "up": 34763,
+      "down": 2287
+    }
+  },
+  "receiverStats": {
+    "sid": 508434132,
+    "timepoint": "2026-12-11T12:02:38.283334+0100",
+    "time": 59532,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 105.272,
+      "bandwidth": 554.7,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33117,
+      "packetsUnique": 33095,
+      "packetsLost": 328,
+      "packetsDropped": 5,
+      "packetsRetransmitted": 345,
+      "packetsBelated": 22,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43702252,
+      "bytesUnique": 43674024,
+      "bytesLost": 412856,
+      "bytesDropped": 6278,
+      "byteAvailBuf": 12159000,
+      "msBuf": 185,
+      "mbitRate": 5.87273,
+      "msTsbPdDelay": 200
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": "12:01:49.112840/!W:SRT.br: @508434132: RCV-DROPPED 1 packet(s). Packet seqno %72842371 delayed for 1.017 ms \n12:01:52.316194/!W:SRT.br: @508434132: RCV-DROPPED 1 packet(s). Packet seqno %72844129 delayed for 0.826 ms \n12:01:59.679846/!W:SRT.br: @508434132: RCV-DROPPED 1 packet(s). Packet seqno %72848223 delayed for 4.088 ms \n12:02:10.479907/!W:SRT.br: @508434132: RCV-DROPPED 1 packet(s). Packet seqno %72854193 delayed for 3.221 ms \n12:02:37.357706/!W:SRT.br: @508434132: RCV-DROPPED 1 packet(s). Packet seqno %72869001 delayed for 3.111 ms"
+  }
+}

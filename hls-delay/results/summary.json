@@ -1,0 +1,412 @@
+{
+  "setups": {
+    "seg6-gop2": {
+      "seg": 6,
+      "gop": 2,
+      "runs": [
+        {
+          "setup": "seg6-gop2",
+          "seg": 6,
+          "gop": 2,
+          "run": 1,
+          "frames": 1200,
+          "medianMs": 19302,
+          "p10Ms": 19302,
+          "p90Ms": 19303,
+          "marks": []
+        },
+        {
+          "setup": "seg6-gop2",
+          "seg": 6,
+          "gop": 2,
+          "run": 2,
+          "frames": 1200,
+          "medianMs": 19176,
+          "p10Ms": 19175,
+          "p90Ms": 19177,
+          "marks": []
+        },
+        {
+          "setup": "seg6-gop2",
+          "seg": 6,
+          "gop": 2,
+          "run": 3,
+          "frames": 1197,
+          "medianMs": 19220,
+          "p10Ms": 19219,
+          "p90Ms": 19221,
+          "marks": []
+        }
+      ],
+      "medianOfRunsMs": 19220
+    },
+    "seg2-gop2": {
+      "seg": 2,
+      "gop": 2,
+      "runs": [
+        {
+          "setup": "seg2-gop2",
+          "seg": 2,
+          "gop": 2,
+          "run": 1,
+          "frames": 1201,
+          "medianMs": 7138,
+          "p10Ms": 7137,
+          "p90Ms": 7139,
+          "marks": []
+        },
+        {
+          "setup": "seg2-gop2",
+          "seg": 2,
+          "gop": 2,
+          "run": 2,
+          "frames": 1201,
+          "medianMs": 7165,
+          "p10Ms": 7164,
+          "p90Ms": 7165,
+          "marks": []
+        },
+        {
+          "setup": "seg2-gop2",
+          "seg": 2,
+          "gop": 2,
+          "run": 3,
+          "frames": 1200,
+          "medianMs": 7126,
+          "p10Ms": 7125,
+          "p90Ms": 7126,
+          "marks": []
+        }
+      ],
+      "medianOfRunsMs": 7138
+    },
+    "seg1-gop1": {
+      "seg": 1,
+      "gop": 1,
+      "runs": [
+        {
+          "setup": "seg1-gop1",
+          "seg": 1,
+          "gop": 1,
+          "run": 1,
+          "frames": 1200,
+          "medianMs": 4192,
+          "p10Ms": 4191,
+          "p90Ms": 4193,
+          "marks": []
+        },
+        {
+          "setup": "seg1-gop1",
+          "seg": 1,
+          "gop": 1,
+          "run": 2,
+          "frames": 1200,
+          "medianMs": 4162,
+          "p10Ms": 4161,
+          "p90Ms": 4162,
+          "marks": []
+        },
+        {
+          "setup": "seg1-gop1",
+          "seg": 1,
+          "gop": 1,
+          "run": 3,
+          "frames": 1206,
+          "medianMs": 4169,
+          "p10Ms": 4168,
+          "p90Ms": 4202,
+          "marks": []
+        }
+      ],
+      "medianOfRunsMs": 4169
+    },
+    "seg2-gop4": {
+      "seg": 2,
+      "gop": 4,
+      "runs": [
+        {
+          "setup": "seg2-gop4",
+          "seg": 2,
+          "gop": 4,
+          "run": 1,
+          "frames": 1200,
+          "medianMs": 13202,
+          "p10Ms": 13201,
+          "p90Ms": 13202,
+          "marks": []
+        },
+        {
+          "setup": "seg2-gop4",
+          "seg": 2,
+          "gop": 4,
+          "run": 2,
+          "frames": 1206,
+          "medianMs": 13210,
+          "p10Ms": 13209,
+          "p90Ms": 13211,
+          "marks": []
+        },
+        {
+          "setup": "seg2-gop4",
+          "seg": 2,
+          "gop": 4,
+          "run": 3,
+          "frames": 1200,
+          "medianMs": 13178,
+          "p10Ms": 13177,
+          "p90Ms": 13179,
+          "marks": []
+        }
+      ],
+      "medianOfRunsMs": 13202
+    },
+    "seg1-gop1-zerolatency": {
+      "seg": 1,
+      "gop": 1,
+      "zerolatency": true,
+      "runs": [
+        {
+          "setup": "seg1-gop1-zerolatency",
+          "seg": 1,
+          "gop": 1,
+          "zerolatency": true,
+          "run": 1,
+          "frames": 1200,
+          "medianMs": 3231,
+          "p10Ms": 3230,
+          "p90Ms": 3232,
+          "marks": []
+        },
+        {
+          "setup": "seg1-gop1-zerolatency",
+          "seg": 1,
+          "gop": 1,
+          "zerolatency": true,
+          "run": 2,
+          "frames": 1200,
+          "medianMs": 3238,
+          "p10Ms": 3237,
+          "p90Ms": 3238,
+          "marks": []
+        },
+        {
+          "setup": "seg1-gop1-zerolatency",
+          "seg": 1,
+          "gop": 1,
+          "zerolatency": true,
+          "run": 3,
+          "frames": 1200,
+          "medianMs": 3212,
+          "p10Ms": 3212,
+          "p90Ms": 3246,
+          "marks": []
+        }
+      ],
+      "medianOfRunsMs": 3231
+    },
+    "seg6-gop2-stall": {
+      "seg": 6,
+      "gop": 2,
+      "stallAtS": 20,
+      "stallS": 8,
+      "runs": [
+        {
+          "setup": "seg6-gop2-stall",
+          "seg": 6,
+          "gop": 2,
+          "stallAtS": 20,
+          "stallS": 8,
+          "run": 1,
+          "frames": 1200,
+          "medianMs": 19186,
+          "p10Ms": 19185,
+          "p90Ms": 19187,
+          "marks": [
+            {
+              "at": 1796819398593,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819406633,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 19186,
+          "afterStallMs": 19185
+        },
+        {
+          "setup": "seg6-gop2-stall",
+          "seg": 6,
+          "gop": 2,
+          "stallAtS": 20,
+          "stallS": 8,
+          "run": 2,
+          "frames": 1200,
+          "medianMs": 19186,
+          "p10Ms": 19186,
+          "p90Ms": 19187,
+          "marks": [
+            {
+              "at": 1796819468463,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819476502,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 19187,
+          "afterStallMs": 19186
+        },
+        {
+          "setup": "seg6-gop2-stall",
+          "seg": 6,
+          "gop": 2,
+          "stallAtS": 20,
+          "stallS": 8,
+          "run": 3,
+          "frames": 1201,
+          "medianMs": 19171,
+          "p10Ms": 19170,
+          "p90Ms": 19172,
+          "marks": [
+            {
+              "at": 1796819538315,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819546355,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 19171,
+          "afterStallMs": 19170
+        }
+      ],
+      "medianOfRunsMs": 19186
+    },
+    "seg1-gop1-stall": {
+      "seg": 1,
+      "gop": 1,
+      "stallAtS": 15,
+      "stallS": 8,
+      "runs": [
+        {
+          "setup": "seg1-gop1-stall",
+          "seg": 1,
+          "gop": 1,
+          "stallAtS": 15,
+          "stallS": 8,
+          "run": 1,
+          "frames": 1042,
+          "medianMs": 4068,
+          "p10Ms": 4067,
+          "p90Ms": 6250,
+          "marks": [
+            {
+              "at": 1796819605588,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819613627,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 4067,
+          "afterStallMs": 6249
+        },
+        {
+          "setup": "seg1-gop1-stall",
+          "seg": 1,
+          "gop": 1,
+          "stallAtS": 15,
+          "stallS": 8,
+          "run": 2,
+          "frames": 1048,
+          "medianMs": 4046,
+          "p10Ms": 4045,
+          "p90Ms": 6228,
+          "marks": [
+            {
+              "at": 1796819660260,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819668297,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 4045,
+          "afterStallMs": 6227
+        },
+        {
+          "setup": "seg1-gop1-stall",
+          "seg": 1,
+          "gop": 1,
+          "stallAtS": 15,
+          "stallS": 8,
+          "run": 3,
+          "frames": 1047,
+          "medianMs": 4191,
+          "p10Ms": 4190,
+          "p90Ms": 6389,
+          "marks": [
+            {
+              "at": 1796819715321,
+              "event": "stall start"
+            },
+            {
+              "at": 1796819723359,
+              "event": "stall end"
+            }
+          ],
+          "beforeStallMs": 4190,
+          "afterStallMs": 6389
+        }
+      ],
+      "medianOfRunsMs": 4068
+    },
+    "quicly-try": {
+      "what": "Quicly phone test: browser camera to the relay Quicly uses, played by the Quicly embed",
+      "browser": "chromium 156.0.8078.4",
+      "date": "2026-12-09T12:37:20.262Z",
+      "runs": [
+        {
+          "setup": "quicly-try",
+          "run": 1,
+          "frames": 600,
+          "medianMs": 386.5,
+          "p10Ms": 380,
+          "p90Ms": 393
+        },
+        {
+          "setup": "quicly-try",
+          "run": 2,
+          "frames": 600,
+          "medianMs": 386,
+          "p10Ms": 379,
+          "p90Ms": 393
+        },
+        {
+          "setup": "quicly-try",
+          "run": 3,
+          "frames": 598,
+          "medianMs": 385,
+          "p10Ms": 378,
+          "p90Ms": 392
+        }
+      ],
+      "medianOfRunsMs": 386
+    }
+  },
+  "environment": {
+    "date": "2026-12-09T12:32:56.305Z",
+    "ffmpeg": "ffmpeg version 9.0.1 Copyright (c) 2000-2026 the FFmpeg developers",
+    "hlsjs": "1.7.5",
+    "browser": "chromium 156.0.8078.4",
+    "machine": "Apple M1, macOS 27.2.1",
+    "runs": 3,
+    "warmupS": 10,
+    "measureS": 40
+  }
+}

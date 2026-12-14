@@ -1,0 +1,88 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 0,
+    "lossPercent": 0,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": null,
+    "sendLatencyParam": "200",
+    "recvLatency": 200,
+    "seed": 1,
+    "duration": 6
+  },
+  "packets": 1983,
+  "delivered": 1983,
+  "lostForGood": 0,
+  "glitches": 0,
+  "missingAtMs": [],
+  "seconds": 3.5,
+  "delayMs": {
+    "median": 203.93254100000013,
+    "p99": 206.806333,
+    "max": 207.06270799999993
+  },
+  "relay": {
+    "dropped": {
+      "up": 0,
+      "down": 0
+    },
+    "forwarded": {
+      "up": 3617,
+      "down": 225
+    }
+  },
+  "receiverStats": {
+    "sid": 688107067,
+    "timepoint": "2026-12-11T10:58:06.587070+0100",
+    "time": 5530,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 2.636,
+      "bandwidth": 386.688,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 3393,
+      "packetsUnique": 3393,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsBelated": 0,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 4477992,
+      "bytesUnique": 4477992,
+      "bytesLost": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12070500,
+      "msBuf": 185,
+      "mbitRate": 6.47753,
+      "msTsbPdDelay": 200
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": "10:58:01.056656/*E:SRT.ea: remove_usock: @688107068 not found as either socket or group. Removing only from epoll system.\n10:58:02.061446/*E:SRT.ei: epoll/update: IPE: update struck E1 which is NOT SUBSCRIBED to @688107068\n10:58:02.061487/*E:SRT.ei: epoll/update: IPE: update struck E1 which is NOT SUBSCRIBED to @688107068"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 100,
+    "lossPercent": 0,
+    "burstMs": 300,
+    "burstEverySec": 10,
+    "latency": 1000,
+    "sendLatencyParam": "1000000",
+    "recvLatency": 1000,
+    "seed": 1,
+    "duration": 60
+  },
+  "packets": 29535,
+  "delivered": 29535,
+  "lostForGood": 0,
+  "late": 0,
+  "glitches": 0,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [],
+  "seconds": 54.4,
+  "delayMs": {
+    "median": 1054.5327499999985,
+    "p99": 1057.5084579999993,
+    "max": 1071.1060829999997
+  },
+  "relay": {
+    "dropped": {
+      "up": 1023,
+      "down": 27
+    },
+    "forwarded": {
+      "up": 35852,
+      "down": 2300
+    }
+  },
+  "receiverStats": {
+    "sid": 474248363,
+    "timepoint": "2026-12-11T12:30:13.806482+0100",
+    "time": 59402,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 101.697,
+      "bandwidth": 492.816,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33502,
+      "packetsUnique": 33023,
+      "packetsLost": 1008,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 1487,
+      "packetsBelated": 479,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 44209496,
+      "bytesUnique": 43578736,
+      "bytesLost": 1264302,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11500500,
+      "msBuf": 989,
+      "mbitRate": 5.95389,
+      "msTsbPdDelay": 1000
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}

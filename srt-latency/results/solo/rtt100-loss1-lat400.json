@@ -1,0 +1,106 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 100,
+    "lossPercent": 1,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 400,
+    "sendLatencyParam": "400000",
+    "recvLatency": 400,
+    "seed": 1,
+    "duration": 60
+  },
+  "packets": 29865,
+  "delivered": 29865,
+  "lostForGood": 0,
+  "late": 10,
+  "glitches": 1,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [
+    40909,
+    40909,
+    40910,
+    40910,
+    40910,
+    40910,
+    40910,
+    40910,
+    40910,
+    40910
+  ],
+  "seconds": 55,
+  "delayMs": {
+    "median": 457.09187499999825,
+    "p99": 465.0636250000025,
+    "max": 507.3939590000009
+  },
+  "relay": {
+    "dropped": {
+      "up": 337,
+      "down": 22
+    },
+    "forwarded": {
+      "up": 34809,
+      "down": 2257
+    }
+  },
+  "receiverStats": {
+    "sid": 480491559,
+    "timepoint": "2026-12-11T12:32:40.219179+0100",
+    "time": 59277,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 102.764,
+      "bandwidth": 558.576,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 32982,
+      "packetsUnique": 32957,
+      "packetsLost": 315,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 339,
+      "packetsBelated": 25,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43524480,
+      "bytesUnique": 43493112,
+      "bytesLost": 396576,
+      "bytesDropped": 0,
+      "byteAvailBuf": 11995500,
+      "msBuf": 387,
+      "mbitRate": 5.87396,
+      "msTsbPdDelay": 400
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": "12:31:40.941387/*E:SRT.ea: remove_usock: @480491560 not found as either socket or group. Removing only from epoll system.\n12:31:41.947455/*E:SRT.ei: epoll/update: IPE: update struck E1 which is NOT SUBSCRIBED to @480491560\n12:31:41.947498/*E:SRT.ei: epoll/update: IPE: update struck E1 which is NOT SUBSCRIBED to @480491560"
+  }
+}

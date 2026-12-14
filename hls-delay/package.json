@@ -1,0 +1,13 @@
+{
+  "name": "stream-delay-test",
+  "private": true,
+  "type": "module",
+  "description": "Measures how far an HLS live stream runs behind the clock, on one machine.",
+  "scripts": {
+    "measure": "node measure.mjs"
+  },
+  "dependencies": {
+    "hls.js": "^1.6.0",
+    "playwright": "1.64.1"
+  }
+}

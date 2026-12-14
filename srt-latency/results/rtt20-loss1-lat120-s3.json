@@ -1,0 +1,95 @@
+{
+  "config": {
+    "sender": "ffmpeg",
+    "rtt": 20,
+    "lossPercent": 1,
+    "burstMs": 0,
+    "burstEverySec": 10,
+    "latency": 120,
+    "sendLatencyParam": "120000",
+    "recvLatency": 120,
+    "seed": 3,
+    "duration": 60
+  },
+  "packets": 30062,
+  "delivered": 30062,
+  "lostForGood": 0,
+  "late": 0,
+  "glitches": 0,
+  "badTsPackets": {
+    "sent": 0,
+    "received": 0
+  },
+  "repeatedPayloads": 176,
+  "missingAtMs": [],
+  "lateAtMs": [],
+  "seconds": 55.4,
+  "delayMs": {
+    "median": 133.7362920000014,
+    "p99": 137.32233400000405,
+    "max": 182.39720800000214
+  },
+  "relay": {
+    "dropped": {
+      "up": 352,
+      "down": 29
+    },
+    "forwarded": {
+      "up": 35714,
+      "down": 2939
+    }
+  },
+  "receiverStats": {
+    "sid": 26909682,
+    "timepoint": "2026-12-11T11:57:19.431704+0100",
+    "time": 59366,
+    "window": {
+      "flow": 8192,
+      "congestion": 8192,
+      "flight": 0
+    },
+    "link": {
+      "rtt": 21.714,
+      "bandwidth": 399.156,
+      "maxBandwidth": 1000
+    },
+    "send": {
+      "packets": 0,
+      "packetsUnique": 0,
+      "packetsLost": 0,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 0,
+      "packetsFilterExtra": 0,
+      "bytes": 0,
+      "bytesUnique": 0,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12288000,
+      "msBuf": 0,
+      "mbitRate": 0,
+      "sendPeriod": 12
+    },
+    "recv": {
+      "packets": 33232,
+      "packetsUnique": 33050,
+      "packetsLost": 320,
+      "packetsDropped": 0,
+      "packetsRetransmitted": 502,
+      "packetsBelated": 181,
+      "packetsFilterExtra": 0,
+      "packetsFilterSupply": 0,
+      "packetsFilterLoss": 0,
+      "bytes": 43854892,
+      "bytesUnique": 43614516,
+      "bytesLost": 402744,
+      "bytesDropped": 0,
+      "byteAvailBuf": 12214500,
+      "msBuf": 103,
+      "mbitRate": 5.90967,
+      "msTsbPdDelay": 120
+    }
+  },
+  "errors": {
+    "sender": "",
+    "receiver": ""
+  }
+}
